@@ -1,1 +1,120 @@
-/* You can add global styles to this file, and also import other style files */
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+
+/* Card container */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* Horizontal form */
+.inline-form {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+/* Label + field */
+.inline-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Labels */
+.label {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* Inputs */
+input,
+select {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Add button */
+button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 4px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #43a047;
+}
+
+/* Divider */
+hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+/* Totals */
+.total {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.summary {
+  margin-left: 10px;
+  margin-bottom: 4px;
+}
+
+/* Expense list */
+.expense {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+.expense {
+  margin-top: 6px;
+}
+
+
+/* Delete button */
+.delete-btn {
+  background-color: #e53935;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  margin-left: 12px;
+}
+
+.delete-btn:hover {
+  background-color: #c62828;
+}
+.total,
+.summary {
+  background-color: #f9fafb;
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: inline-block;
+}
